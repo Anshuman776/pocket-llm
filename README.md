@@ -6,11 +6,10 @@ downloaded once from HuggingFace and running entirely on your device.
 ---
 # Download Apk : https://drive.google.com/drive/folders/1q1o9EjPNIdth72SPAD_t4uEF5bSmiMGX
 ---
-![WhatsApp Image 2026-04-06 at 23 43 07](https://github.com/user-attachments/assets/ff9d4601-1d47-4ea7-b9b3-533f63fb912b)
-
-![WhatsApp Image 2026-04-06 at 23 43 07 (1)](https://github.com/user-attachments/assets/436f9506-ba44-4c4e-978c-9bee447895e3)
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ff9d4601-1d47-4ea7-b9b3-533f63fb912b" width="45%" />
+  <img src="https://github.com/user-attachments/assets/436f9506-ba44-4c4e-978c-9bee447895e3" width="45%" />
+</p>
 ---
 
 ## 📋 Requirements
