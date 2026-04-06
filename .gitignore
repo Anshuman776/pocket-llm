@@ -1,0 +1,27 @@
+# Android/Gradle build outputs
+.gradle/
+**/build/
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Kotlin/Java
+*.class
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
